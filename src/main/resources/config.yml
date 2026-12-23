@@ -1,0 +1,117 @@
+# ============================================================
+# EtereaSoulBind 1.0.0 — configuração principal
+# Item vinculado é pessoal: só o dono usa/equipa/pega, fica no
+# inventário ao morrer (keepInventory por item) e não transfere.
+# Recarregue com /soulbind reload (config inválida mantém a anterior).
+# ============================================================
+
+vinculo:
+  # Custo para vincular. Moeda do EtereaEconomy (cash, money, coins...).
+  # Custo 0 = grátis (não exige EtereaEconomy).
+  # Com custo > 0 e sem EtereaEconomy, o vínculo é RECUSADO (fail-closed).
+  custo: 2
+  moeda: cash
+  # Nome amigável da moeda nas mensagens/menus.
+  moeda-nome: "💎 Cash"
+  # Tempo da sessão de confirmação no menu (segundos).
+  sessao-segundos: 30
+  # Limite padrão de itens vinculados por jogador.
+  limite-padrao: 3
+  # Limites por permissão (vale o maior que o jogador tiver).
+  limite-permissoes:
+    eterea.soulbind.limit.5: 5
+    eterea.soulbind.limit.10: 10
+  # Admin (eterea.soulbind.admin) sem limite?
+  admin-sem-limite: true
+
+desvincular:
+  # Custo e cooldown para o dono desvincular pelo menu.
+  custo: 5
+  moeda: cash
+  moeda-nome: "💎 Cash"
+  cooldown-horas: 24
+
+itens:
+  # Só item de quantidade 1 vincula (stack nunca).
+  # Materiais proibidos de vincular (nome do Material do Paper).
+  blacklist:
+    - BEDROCK
+    - BARRIER
+    - COMMAND_BLOCK
+    - STRUCTURE_BLOCK
+    - SPAWNER
+  # Se a whitelist tiver algo, SÓ esses materiais podem vincular.
+  whitelist: []
+  # Shulker box / bundle com conteúdo dentro nunca vincula.
+  bloquear-conteiner-com-conteudo: true
+  # Linha de lore adicionada ao item vinculado. Placeholders:
+  # {dono} = nick do dono. Deixe "" para não adicionar lore.
+  # ATENÇÃO: essa linha também serve de marca para o ClearDrops+
+  # proteger o item dropado — veja o LEIA-ME.
+  lore: "&8✦ &7Vinculado a &f{dono}"
+  # Posição da linha: topo (primeira) ou fim (última).
+  lore-posicao: fim
+
+morte:
+  # keepInventory por item: item vinculado SEMPRE fica no inventário
+  # ao morrer, independente do gamerule. Não desligue sem querer:
+  # é a regra central do plugin.
+  manter-no-inventario: true
+
+protecoes:
+  # Bloquear Q / jogar fora pelo inventário.
+  bloquear-drop-manual: true
+  # Outro jogador não pega, não usa, não equipa, não consome.
+  somente-dono-usa: true
+  # Craft que consome o item vinculado é bloqueado.
+  bloquear-craft: true
+  # Bigorna/encantamento/mesa de ferraria pelo dono, preservando o vínculo.
+  permitir-bigorna: true
+  permitir-encantamento: true
+  permitir-smithing: true
+  # Rebolo apagaria encantamentos: bloqueado por padrão.
+  permitir-grindstone: false
+  # Item frame / armor stand / dispenser / funil bloqueados.
+  bloquear-expositores: true
+  bloquear-funil: true
+
+armazenamentos-permitidos:
+  # Onde o DONO pode guardar o item vinculado.
+  # Ender chest sempre permitido se estiver nesta lista de tipos.
+  tipos:
+    - ENDER_CHEST
+  # Cofres virtuais (ChestPlus e similares): o plugin reconhece o
+  # inventário pelo título e/ou pela classe do holder. CONFIRA no
+  # seu servidor qual título/classe o seu ChestPlus usa e ajuste —
+  # veja o LEIA-ME. Comparação sem diferenciar maiúsculas, "contém".
+  titulos-contem:
+    - "cofre"
+  holder-contem:
+    - "chestplus"
+  # Se true, qualquer inventário de plugin (holder não-vanilla) com
+  # título casando acima é tratado como cofre próprio. Mantenha
+  # false se tiver leilão/loja com título parecido!
+  aceitar-titulo-sem-holder: false
+
+chao:
+  # Se o item cair no chão por caminho excepcional: indestrutível
+  # (lava/cacto/fogo/void/explosão/despawn), só o dono pega, e o
+  # dono retorna pelo menu /soulbind.
+  indestrutivel: true
+  # Metadata/scoreboard tag de proteção para plugins de limpeza
+  # (ClearDrops+). Veja o trecho de configuração no LEIA-ME.
+  marca-protecao: "eterea_soulbind"
+
+retorno:
+  # Retornar item que está no chão/pendente pelo menu.
+  custo: 0
+  moeda: cash
+  moeda-nome: "💎 Cash"
+  cooldown-segundos: 0
+
+sons:
+  abrir-menu: BLOCK_CHEST_OPEN
+  fechar-menu: BLOCK_CHEST_CLOSE
+  clique: UI_BUTTON_CLICK
+  sucesso: ENTITY_EXPERIENCE_ORB_PICKUP
+  erro: ENTITY_VILLAGER_NO

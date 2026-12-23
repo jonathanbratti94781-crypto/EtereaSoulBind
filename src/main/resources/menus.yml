@@ -1,0 +1,139 @@
+# Menus do EtereaSoulBind — 100% editáveis.
+# Ícone: material do Paper (ex.: NETHER_STAR) ou "oraxen:<id>"
+# (se o Oraxen não tiver o id, usa o icone-fallback).
+# Cores: &#RRGGBB por letra e & legado. Placeholders nos textos:
+# {item} {dono} {custo} {moeda} {limite} {atual} {estado} {tempo}
+
+vincular:
+  titulo: "&#1F40FF&l✦ &#304EFF&lᴠ&#3956FF&lɪ&#415DFF&lɴ&#4A64FF&lᴄ&#526BFF&lᴜ&#4862FF&lʟ&#3E5AFF&lᴀ&#3351FF&lʀ &#1F40FF&l✦"
+  linhas: 3
+  fundo:
+    icone: GRAY_STAINED_GLASS_PANE
+    nome: " "
+  aviso:
+    slot: 0
+    icone: "oraxen:info"
+    icone-fallback: BOOK
+    nome: "&c&l⚠ ᴀᴠɪꜱᴏ ɪᴍᴘᴏʀᴛᴀɴᴛᴇ"
+    lore:
+      - ""
+      - "&7Segure &fEXATAMENTE &7o item"
+      - "&7que deseja vincular."
+      - ""
+      - "&7O item vinculado:"
+      - "&f• ꜰɪᴄᴀ ɴᴏ ɪɴᴠᴇɴᴛᴀʀɪᴏ ᴀᴏ ᴍᴏʀʀᴇʀ"
+      - "&f• ꜱᴏ ᴠᴏᴄᴇ ᴘᴏᴅᴇ ᴜꜱᴀʀ"
+      - "&f• ɴᴀᴏ ᴘᴏᴅᴇ ꜱᴇʀ ᴛʀᴀɴꜱꜰᴇʀɪᴅᴏ"
+      - ""
+      - "&7Verifique antes de confirmar."
+  # Estágio 1 — explicação (item da mão ainda não vinculado)
+  explicacao:
+    slot: 13
+    icone: "oraxen:repair"
+    icone-fallback: ANVIL
+    nome: "&#2EFF22✦ &#37FF2Cꜱ&#3CFF31ɪ&#40FF35ꜱ&#45FF3Aᴛ&#4AFF3Fᴇ&#4EFF44ᴍ&#53FF49ᴀ &#5CFF52ᴅ&#60FF57ᴇ ᴠ&#5BFF51ɪ&#56FF4Cɴ&#51FF47ᴄ&#4CFF42ᴜ&#47FF3Cʟ&#42FF37ᴀ&#3DFF32ᴄ&#38FF2D&#33FF27ᴀ&#2EFF22ᴏ"
+    lore:
+      - ""
+      - "&7Item em sua mão:"
+      - "&f{item}"
+      - ""
+      - "&7Vincule o item ao seu nickname."
+      - ""
+      - "&fApós vincular:"
+      - "&8▪ &7ꜰɪᴄᴀ ɴᴏ ɪɴᴠᴇɴᴛᴀʀɪᴏ ᴀᴏ ᴍᴏʀʀᴇʀ"
+      - "&8▪ &7ᴀᴘᴇɴᴀꜱ ᴠᴏᴄᴇ ᴘᴏᴅᴇʀᴀ ᴜꜱᴀʀ"
+      - "&8▪ &7ɴᴀᴏ ᴘᴏᴅᴇʀᴀ ꜱᴇʀ ᴛʀᴀɴꜱꜰᴇʀɪᴅᴏ"
+      - ""
+      - "&8ᴠɪɴᴄᴜʟᴏꜱ: &f{atual}/{limite}"
+      - "&8ᴄᴜꜱᴛᴏ: &b{custo} {moeda}"
+      - ""
+      - "&b▸ &fᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ɪɴɪᴄɪᴀʀ"
+  # Estágio 2 — confirmação visual (sessão travada no item)
+  confirmar:
+    slot: 13
+    icone: "oraxen:repair"
+    icone-fallback: ANVIL
+    nome: "&#2EFF22⚡ &#39FF2Eᴄ&#3FFF33ᴏ&#44FF39ɴ&#4AFF3Fꜰ&#4FFF45ɪ&#55FF4Bʀ&#5AFF50ᴍ&#60FF56ᴀ&#65FF5Cʀ &#5AFF50ᴏ&#55FF4Bᴘ&#4FFF45ᴇ&#4AFF3Fʀ&#44FF39ᴀ&#3FFF33ᴄ&#39FF2Ȩ&#34FF28ᴀ&#2EFF22ᴏ"
+    lore:
+      - ""
+      - "&7ᴠᴏᴄᴇ ᴇꜱᴛᴀ ᴘʀᴇꜱᴛᴇꜱ ᴀ ᴠɪɴᴄᴜʟᴀʀ:"
+      - "&f{item}"
+      - ""
+      - "&8▪ &7ᴄᴜꜱᴛᴏ: &b{custo} {moeda}"
+      - "&8▪ &7A cobrança só sai se vincular"
+      - ""
+      - "&b▸ &fᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴘʀᴏꜱꜱᴇɢᴜɪʀ"
+  # Estágio 3 — confirmação final (cobra e vincula)
+  confirmar-final:
+    slot: 13
+    icone: "oraxen:check"
+    icone-fallback: LIME_DYE
+    nome: "&#2EFF22✔ &#38FF2Dᴄ&#3DFF32ᴏ&#42FF37ɴ&#47FF3Cꜰ&#4CFF42ɪ&#51FF47ʀ&#56FF4Cᴍ&#5BFF51ᴀ&#60FF57ʀ ᴠ&#5BFF51ɪ&#56FF4Cɴ&#51FF47ᴄ&#4CFF42ᴜ&#47FF3Cʟ&#42FF37ᴀ&#3DFF32ᴄ&#38FF2D&#33FF27ᴀ&#2EFF22ᴏ"
+    lore:
+      - ""
+      - "&7ɪᴛᴇᴍ ᴇᴍ ꜱᴜᴀ ᴍᴀᴏ:"
+      - "&f{item}"
+      - ""
+      - "&8▪ &7ᴄᴜꜱᴛᴏ: &b{custo} {moeda}"
+      - "&8▪ &7Processo permanente"
+      - ""
+      - "&a▸ &fᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴄᴏɴᴄʟᴜɪʀ"
+  # Item da mão já vinculado ao jogador: botão vira desvincular
+  desvincular:
+    slot: 13
+    icone: "oraxen:cross"
+    icone-fallback: RED_DYE
+    nome: "&c✖ ᴅᴇꜱᴠɪɴᴄᴜʟᴀʀ ɪᴛᴇᴍ"
+    lore:
+      - ""
+      - "&7Item vinculado a &f{dono}&7:"
+      - "&f{item}"
+      - ""
+      - "&8▪ &7ᴄᴜꜱᴛᴏ: &b{custo} {moeda}"
+      - "&8▪ &7ᴄᴏᴏʟᴅᴏᴡɴ: &f{tempo}"
+      - ""
+      - "&c▸ &fᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ᴅᴇꜱᴠɪɴᴄᴜʟᴀʀ"
+  fechar:
+    slot: 26
+    icone: "oraxen:cross"
+    icone-fallback: BARRIER
+    nome: "&c✖ ꜰᴇᴄʜᴀʀ ᴍᴇɴᴜ"
+    lore: []
+
+lista:
+  titulo: "&#1F40FF&l✦ &#304EFF&lᴍ&#3956FF&lᴇ&#415DFF&lᴜ&#4A64FF&lꜱ &#526BFF&lɪ&#4862FF&lᴛ&#3E5AFF&lᴇ&#3351FF&lɴ&#304EFF&lꜱ &#1F40FF&l✦"
+  linhas: 6
+  fundo:
+    icone: GRAY_STAINED_GLASS_PANE
+    nome: " "
+  # Slots onde os itens vinculados aparecem (um por vínculo)
+  slots-itens: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34, 37, 38, 39, 40, 41, 42, 43]
+  item-lore-extra:
+    - ""
+    - "&8▪ &7ᴇꜱᴛᴀᴅᴏ: &f{estado}"
+    - "&8▪ &7ᴅᴏɴᴏ: &f{dono}"
+    - ""
+    - "&b▸ &fᴄʟɪǫᴜᴇ ᴘᴀʀᴀ ʀᴇᴛᴏʀɴᴀʀ (se estiver no chão/cofre)"
+  vazio:
+    slot: 22
+    icone: CHEST
+    icone-fallback: CHEST
+    nome: "&7ɴᴇɴʜᴜᴍ ɪᴛᴇᴍ ᴠɪɴᴄᴜʟᴀᴅᴏ"
+    lore:
+      - ""
+      - "&7Segure um item e use &f/vincular&7."
+  vincular-novo:
+    slot: 49
+    icone: "oraxen:repair"
+    icone-fallback: ANVIL
+    nome: "&#2EFF22✦ ᴠɪɴᴄᴜʟᴀʀ ɪᴛᴇᴍ ᴅᴀ ᴍᴀᴏ"
+    lore:
+      - ""
+      - "&8ᴠɪɴᴄᴜʟᴏꜱ: &f{atual}/{limite}"
+      - "&8ᴄᴜꜱᴛᴏ: &b{custo} {moeda}"
+  fechar:
+    slot: 53
+    icone: "oraxen:cross"
+    icone-fallback: BARRIER
+    nome: "&c✖ ꜰᴇᴄʜᴀʀ ᴍᴇɴᴜ"
+    lore: []

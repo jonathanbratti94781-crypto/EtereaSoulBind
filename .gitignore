@@ -1,0 +1,13 @@
+.gradle/
+build/
+out/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+# jars locais não vão pro Git
+libs/*.jar
+# dados/config locais de servidor de teste
+run/
+*.db
+*.log

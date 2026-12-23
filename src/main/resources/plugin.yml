@@ -1,0 +1,31 @@
+name: EtereaSoulBind
+version: '${version}'
+main: dev.eterea.soulbind.EtereaSoulBind
+api-version: '1.21'
+author: BrattiMc
+description: Item vinculado ao dono — keepInventory por item, sem empréstimo, retorno pelo menu.
+softdepend: [EtereaEconomy, PlaceholderAPI, Oraxen, ChestPlus]
+commands:
+  vincular:
+    description: Abre o menu de vincular/desvincular o item da mão.
+    usage: /vincular
+  soulbind:
+    description: Menu dos seus itens vinculados e comandos do EtereaSoulBind.
+    aliases: [etereasoulbind]
+    usage: /soulbind [vincular|retornar|desvincular|reload|admin]
+permissions:
+  eterea.soulbind.use:
+    description: Usar o menu de vincular e o menu de itens vinculados.
+    default: true
+  eterea.soulbind.admin:
+    description: Bind/unbind/inspecionar/retornar itens de outros jogadores e reload.
+    default: op
+  eterea.soulbind.bypass:
+    description: Ignora as travas anti-transferência (staff). Não ignora confisco de item de outro dono sem admin.
+    default: false
+  eterea.soulbind.limit.5:
+    description: Limite de 5 itens vinculados (configurável em config.yml).
+    default: false
+  eterea.soulbind.limit.10:
+    description: Limite de 10 itens vinculados (configurável em config.yml).
+    default: false
