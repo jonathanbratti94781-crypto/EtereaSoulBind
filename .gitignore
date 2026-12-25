@@ -12,3 +12,4 @@ run/
 *.db
 *.log
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
