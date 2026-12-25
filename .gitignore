@@ -11,3 +11,4 @@ libs/*.jar
 run/
 *.db
 *.log
+*.jar

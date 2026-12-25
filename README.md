@@ -61,3 +61,14 @@ Placeholders (PlaceholderAPI): `%etereasoulbind_vinculados%`,
 
 API pública via ServicesManager: `dev.eterea.soulbind.api.SoulBindAPI`
 (`isBound`, `ownerOf`, `bindIdOf`, `countBound`, `bindIdsOf`).
+
+## Créditos
+
+Plugin próprio de **BrattiMc** (suíte Eterea), escrito do zero para o
+servidor Eterea. A ideia de vincular itens ao dono foi inspirada no
+[ItemSoulBind](https://github.com/mk7a-mc/ItemSoulBind), de **mk7a**,
+que o servidor usava antes — créditos ao autor original pela ideia.
+Este projeto **não contém código do ItemSoulBind**: foi refeito do
+zero (keepInventory por item, sem empréstimo, menu próprio e cobrança
+pela API do EtereaEconomy) e não lê itens vinculados pelo plugin
+antigo.
